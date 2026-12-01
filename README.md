@@ -1,2 +1,12 @@
-# it-equipment-coordinator-labs
-Hands-on simulated IT equipment inventory, deployment, asset lifecycle management, and fulfillment center troubleshooting labs.
+# IT Equipment Coordinator Labs
+
+Hands-on simulated projects covering asset inventory, equipment deployment, incident management, troubleshooting and lifecycle management in a fulfillment center.
+
+| Lab | Topic | Status |
+|---|---|---|
+| [IT 001](it-lab-001-asset-inventory/README.md) | Equipment Inventory and Deployment | Complete |
+| IT 002 | Barcode Scanner, Label Printer and Workstation Troubleshooting | Planned |
+
+All exercises use simulated equipment and incident records, not internal company data or production infrastructure.
+
+For routing and switching exercises, see my [networking labs](https://github.com/TonyBWeeks/networking-labs).
