@@ -32,7 +32,9 @@ I conducted a simulated fulfillment center equipment inventory audit, comparing 
 
 The five discrepancies remain open until the appropriate actions are completed and verified. The five correctly accounted-for assets require no corrective action.
 
-## Excel deliverable
+## Deliverable
+
+[IT_Lab003_Inventory_Audit.xlsx](IT_Lab003_Inventory_Audit.xlsx) — my completed inventory audit, asset reconciliation, corrective action tracking and Excel dashboard.
 
 The workbook contains three worksheets:
 
