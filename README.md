@@ -1,6 +1,10 @@
+![Tony Weeks — IT Equipment Coordinator Labs](assets/portfolio-banner.jpg)
+
+[Networking Labs](https://github.com/TonyBWeeks/networking-labs) · [Tony Weeks](https://github.com/TonyBWeeks)
+
 # IT Equipment Coordinator Labs
 
-Hands-on simulated projects covering asset inventory, equipment deployment, incident management, troubleshooting and lifecycle management in a fulfillment center.
+In these simulated fulfillment center labs, I track equipment from deployment through troubleshooting and inventory audits. The third lab includes an Excel dashboard for reviewing discrepancies.
 
 | Lab | Topic | Status |
 |---|---|---|
